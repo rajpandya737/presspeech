@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDisplayName</key>
-	<string>Presspeech</string>
+	<string>Presspeech Local</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>
@@ -20,21 +20,21 @@
 		</dict>
 	</array>
 	<key>CFBundleExecutable</key>
-	<string>Presspeech</string>
+	<string>PresspeechLocal</string>
 	<key>CFBundleIconFile</key>
 	<string>Presspeech</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.local.presspeech</string>
+	<string>com.rajpandya.presspeech</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>Presspeech</string>
+	<string>Presspeech Local</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.3.13</string>
+	<string>0.3.14</string>
 	<key>CFBundleVersion</key>
-	<string>36</string>
+	<string>37</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>14.0</string>
 	<key>LSUIElement</key>
